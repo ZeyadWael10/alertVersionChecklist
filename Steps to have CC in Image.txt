@@ -1,0 +1,13 @@
+Package Link: https://github.com/sassoftware/vi-solution-extensions/blob/main/docs/pages/1-getting-started.md
+
+
+Step 1: Make Sure that the image have the latest windows update and drivers is up to date.
+
+Step 2: Download the latest stable version of node.js from the link below
+link: https://nodejs.org/en/download
+
+Step 2: Make sure that you have installed AngularJS Globally on your machine.
+link: https://angular.dev/installation
+
+Step 2: Download VS Code from the link below
+link: https://code.visualstudio.com/download
